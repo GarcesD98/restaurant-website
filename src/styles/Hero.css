@@ -206,4 +206,26 @@
             padding: 16px 12px !important;
         }
     }
+
+    @media (max-width: 768px) {
+        .hero .hero-buttons {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 12px;
+            width: 100%;
+        }
+    
+        .hero .hero-buttons a {
+            flex: 1 1 0;
+            min-width: 0;
+            padding: 14px 8px !important;
+            font-size: 1rem !important;
+            font-weight: 600;
+            line-height: 1.3;
+            text-align: center;
+            white-space: nowrap;
+            border-radius: 16px;
+        }
+    }
 }
