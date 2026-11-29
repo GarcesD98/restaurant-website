@@ -137,3 +137,64 @@
         font-size: 0.95rem;
     }
 }
+
+
+@media (max-width: 768px) {
+    .hero {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    .hero-overlay {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+
+        padding: 110px 6% 60px;
+        align-items: flex-start;
+    }
+
+    .hero-subtitle {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+        line-height: 1.5;
+    }
+
+    .hero h1 {
+        width: 100%;
+        max-width: 100%;
+        font-size: clamp(2.1rem, 7vw, 3rem);
+        line-height: 1.12;
+        overflow-wrap: break-word;
+    }
+
+    .hero-description {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .hero-buttons a {
+        flex: 1 1 155px;
+        text-align: center;
+        padding: 14px 18px;
+        font-size: 0.95rem;
+        line-height: 1.4;
+        text-decoration: none;
+    }
+}

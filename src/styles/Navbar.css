@@ -204,3 +204,40 @@
         display: none;
     }
 }
+
+
+@media (max-width: 768px) {
+    .navbar-container {
+        width: 100%;
+        padding: 0 6%;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: clamp(1.35rem, 5.5vw, 1.8rem);
+        letter-spacing: 1px;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    .hamburger {
+        flex-shrink: 0;
+    }
+
+    .reserve-btn {
+        display: none;
+    }
+}
+
+/* Remove underlines from navigation and button links */
+.logo,
+.reserve-btn,
+.primary-btn,
+.secondary-btn {
+    text-decoration: none;
+}
+
+/* Fix hamburger animation */
+.hamburger.open span:nth-child(1) {
+    transform: translateY(12.5px) rotate(45deg);
+}
